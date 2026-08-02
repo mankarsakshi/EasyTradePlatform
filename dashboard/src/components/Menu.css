@@ -1,0 +1,87 @@
+.profile-container{
+    position:relative;
+}
+
+.profile{
+    display:flex;
+    align-items:center;
+    cursor:pointer;
+}
+
+.avatar{
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    background:#387ed1;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    margin-right:10px;
+}
+
+.username{
+    margin:0;
+    font-weight:500;
+}
+
+.profile-dropdown{
+    position:absolute;
+    right:0;
+    top:55px;
+    width:250px;
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 5px 18px rgba(0,0,0,.15);
+    z-index:999;
+}
+
+.profile-header{
+    display:flex;
+    align-items:center;
+    padding:15px;
+}
+
+.avatar.large{
+    width:50px;
+    height:50px;
+    font-size:20px;
+    margin-right:12px;
+}
+
+.profile-header h4{
+    margin:0;
+    font-size:15px;
+}
+
+.profile-header p{
+    margin-top:4px;
+    color:gray;
+    font-size:13px;
+}
+
+.dropdown-item{
+    display:block;
+    padding:12px 16px;
+    text-decoration:none;
+    color:#333;
+}
+
+.dropdown-item:hover{
+    background:#f5f5f5;
+}
+
+.logout-btn{
+    width:100%;
+    border:none;
+    background:#fff;
+    color:red;
+    padding:12px 16px;
+    text-align:left;
+    cursor:pointer;
+}
+
+.logout-btn:hover{
+    background:#f5f5f5;
+}
